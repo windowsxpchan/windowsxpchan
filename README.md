@@ -1,9 +1,56 @@
-- 👋 Hi, I’m @windowsxpchan, also known as @id0ts on other networks
-- 👀 I’m interested in photography and vintage abandonware
+<p align="center">
+  <img src="assets/banner.svg" alt="Dots Stewart, also known as windowsxpchan: phone unlocker, tinkerer and abandonware fan from Scotland" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://dotsunlocks.com"><img src="https://img.shields.io/badge/dotsunlocks.com-1356cf?style=for-the-badge" alt="Website: dotsunlocks.com"></a>
+  <a href="https://x.com/id0ts"><img src="https://img.shields.io/badge/X-@id0ts-000000?style=for-the-badge" alt="X: @id0ts"></a>
+  <a href="https://tiktok.com/@satisfyingrepairs"><img src="https://img.shields.io/badge/TikTok-@satisfyingrepairs-fe2c55?style=for-the-badge" alt="TikTok: @satisfyingrepairs"></a>
+</p>
+
+## 👋 Hi, I'm Dots
+
+I'm **@windowsxpchan** here and **[@id0ts](https://x.com/id0ts)** on other networks. I've been into tech since I could walk, and I work for iFlexIT Solutions LTD, the parent company of Fone Unlocker in Scotland.
+
+- 👀 I'm interested in photography and vintage abandonware
 - 📫 Shoot me a DM on social media or look for my email on my repos
 - 😄 Pronouns: he/him
 
-<!---
-windowsxpchan/windowsxpchan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/windowsxpchan/Bookr"><img src="https://raw.githubusercontent.com/windowsxpchan/Bookr/main/res/banner.png" alt="Bookr banner" width="100%"></a>
+      <h3>🔧 <a href="https://github.com/windowsxpchan/Bookr">Bookr</a></h3>
+      <p>A work ticket tracker for repair shops. Book repairs in, print slips, track the work and get paid. Runs on Windows 7 and later, with an Android app for technicians.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C17-00599C?style=flat-square&logo=c&logoColor=white" alt="C17">
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
+        <img src="https://img.shields.io/github/v/release/windowsxpchan/Bookr?style=flat-square&color=555" alt="Latest Bookr release">
+      </p>
+      <p><a href="https://github.com/windowsxpchan/Bookr/releases/latest"><b>Download</b></a> · <a href="https://windowsxpchan.github.io/Bookr/manual/"><b>Manual</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/windowsxpchan/signme"><img src="https://raw.githubusercontent.com/windowsxpchan/signme/main/docs/banner.svg" alt="SignMe banner" width="100%"></a>
+      <h3>✍️ <a href="https://github.com/windowsxpchan/signme">SignMe</a></h3>
+      <p>A free, open-source alternative to DocuSign for Nextcloud. Request, sign and verify PDFs, and keep every signed copy on your own server.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+        <img src="https://img.shields.io/badge/Nextcloud-0082C9?style=flat-square&logo=nextcloud&logoColor=white" alt="Nextcloud">
+        <img src="https://img.shields.io/github/v/release/windowsxpchan/signme?style=flat-square&color=555" alt="Latest SignMe release">
+      </p>
+      <p><a href="https://github.com/windowsxpchan/signme/releases/latest"><b>Download</b></a> · <a href="https://github.com/windowsxpchan/signme#readme"><b>Read more</b></a></p>
+    </td>
+  </tr>
+</table>
+
+## 🧰 More from the workbench
+
+| Project | What it does | Built with |
+|---|---|---|
+| 🎵 **[Beatclone Install Tool](https://github.com/windowsxpchan/Beatclone-Install-Tool)** | Installs Beatclone on an Android device from a Windows PC: the APK, assets and user file, all over ADB | C# |
+| 🖼️ **[Aronium Logo Changer](https://github.com/windowsxpchan/aronium-logo-changer)** | Puts your own logo on the Aronium POS login screen without modifying any Aronium files | C#, PowerShell |
+| 💾 **[WorkTracer](https://github.com/windowsxpchan/WorkTracer)** | Custom revisions of GrenSoft's abandoned repair shop software, bringing it up to modern standards | HTML, PHP |
+
+> 🕰️ **From abandonware to brand new:** I started out patching WorkTracer to keep it alive at work. Bookr is the clean-room rewrite, and it can import your old WorkTracer data.
