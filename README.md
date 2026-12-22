@@ -52,6 +52,6 @@ I'm **@windowsxpchan** here and **[@id0ts](https://x.com/id0ts)** on other netwo
 |---|---|---|
 | 🎵 **[Beatclone Install Tool](https://github.com/windowsxpchan/Beatclone-Install-Tool)** | Installs Beatclone on an Android device from a Windows PC: the APK, assets and user file, all over ADB | C# |
 | 🖼️ **[Aronium Logo Changer](https://github.com/windowsxpchan/aronium-logo-changer)** | Puts your own logo on the Aronium POS login screen without modifying any Aronium files | C#, PowerShell |
-| 💾 **[WorkTracer](https://github.com/windowsxpchan/WorkTracer)** | Custom revisions of GrenSoft's abandoned repair shop software, bringing it up to modern standards | HTML, PHP |
+| 💾 **[WorkTracer](https://github.com/windowsxpchan/WorkTracer)** | **Abandoned, replaced by [Bookr](https://github.com/windowsxpchan/Bookr).** Custom revisions of GrenSoft's old repair shop software | HTML, PHP |
 
 > 🕰️ **From abandonware to brand new:** I started out patching WorkTracer to keep it alive at work. Bookr is the clean-room rewrite, and it can import your old WorkTracer data.
