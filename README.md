@@ -6,7 +6,7 @@
   <a href="https://dotsunlocks.com"><img src="https://img.shields.io/badge/dotsunlocks.com-1356cf?style=for-the-badge" alt="Website: dotsunlocks.com"></a>
   <a href="https://x.com/id0ts"><img src="https://img.shields.io/badge/X-@id0ts-000000?style=for-the-badge" alt="X: @id0ts"></a>
   <a href="https://tiktok.com/@satisfyingrepairs"><img src="https://img.shields.io/badge/TikTok-@satisfyingrepairs-fe2c55?style=for-the-badge" alt="TikTok: @satisfyingrepairs"></a>
-  <img src="https://img.shields.io/badge/Discord-@id0ts-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: @id0ts">
+  <a href="https://discord.com/users/276453068986515466"><img src="https://img.shields.io/badge/Discord-@id0ts-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: @id0ts"></a>
 </p>
 
 ## 👋 Hi, I'm Dots
