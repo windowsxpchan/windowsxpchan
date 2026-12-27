@@ -22,6 +22,30 @@ I'm **@windowsxpchan** here and **[@id0ts](https://x.com/id0ts)** on other netwo
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/windowsxpchan/XPerienceME"><img src="https://raw.githubusercontent.com/windowsxpchan/XPerienceME/main/assets/banner.png" alt="XPerienceME banner" width="100%"></a>
+      <h3>🪟 <a href="https://github.com/windowsxpchan/XPerienceME">XPerienceME</a></h3>
+      <p>Windows XP, as if it never stopped evolving. A modern, customisable shell with glass, Aero Peek and Snap, widgets, sticky notes and themes.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#">
+        <img src="https://img.shields.io/badge/Windows%20XP-SP3-D9822B?style=flat-square" alt="Windows XP SP3">
+        <img src="https://img.shields.io/github/v/release/windowsxpchan/XPerienceME?include_prereleases&style=flat-square&color=555" alt="Latest XPerienceME release">
+      </p>
+      <p><a href="https://github.com/windowsxpchan/XPerienceME/releases"><b>Download</b></a> · <a href="https://github.com/windowsxpchan/XPerienceME#readme"><b>Read more</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/windowsxpchan/open-progwrp"><img src="https://raw.githubusercontent.com/windowsxpchan/open-progwrp/main/docs/banner.png" alt="open-progwrp banner" width="100%"></a>
+      <h3>🌐 <a href="https://github.com/windowsxpchan/open-progwrp">open-progwrp</a></h3>
+      <p>Brings a current Chromium to Windows XP. Open source replacements, written from scratch, for the closed progwrp files that the Supermium browser depends on.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C">
+        <img src="https://img.shields.io/badge/Windows%20XP-SP3-D9822B?style=flat-square" alt="Windows XP SP3">
+        <img src="https://img.shields.io/github/v/release/windowsxpchan/open-progwrp?include_prereleases&style=flat-square&color=555" alt="Latest open-progwrp release">
+      </p>
+      <p><a href="https://github.com/windowsxpchan/open-progwrp/releases"><b>Download</b></a> · <a href="https://github.com/windowsxpchan/open-progwrp#readme"><b>Read more</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/windowsxpchan/Bookr"><img src="https://raw.githubusercontent.com/windowsxpchan/Bookr/main/res/banner.png" alt="Bookr banner" width="100%"></a>
       <h3>🔧 <a href="https://github.com/windowsxpchan/Bookr">Bookr</a></h3>
       <p>A work ticket tracker for repair shops. Book repairs in, print slips, track the work and get paid. Runs on Windows 7 and later, with an Android app for technicians.</p>
@@ -51,6 +75,7 @@ I'm **@windowsxpchan** here and **[@id0ts](https://x.com/id0ts)** on other netwo
 | Project | What it does | Built with |
 |---|---|---|
 | 🎵 **[Beatclone Install Tool](https://github.com/windowsxpchan/Beatclone-Install-Tool)** | Installs Beatclone on an Android device from a Windows PC: the APK, assets and user file, all over ADB | C# |
+| 📱 **[Aronium Notes Checker](https://github.com/windowsxpchan/aronium-notes-checker)** | Aronium POS plugin that highlights sold devices in an Excel stock list, using the IMEI or serial in the sale note | C# |
 | 🖼️ **[Aronium Logo Changer](https://github.com/windowsxpchan/aronium-logo-changer)** | Puts your own logo on the Aronium POS login screen without modifying any Aronium files | C#, PowerShell |
 | 💾 **[WorkTracer](https://github.com/windowsxpchan/WorkTracer)** | **Abandoned, replaced by [Bookr](https://github.com/windowsxpchan/Bookr).** Custom revisions of GrenSoft's old repair shop software | HTML, PHP |
 
