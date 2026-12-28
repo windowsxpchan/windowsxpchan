@@ -111,9 +111,9 @@ I'm **@windowsxpchan** here and **[@id0ts](https://x.com/id0ts)** on other netwo
       <p>
         <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
         <img src="https://img.shields.io/badge/Nextcloud-0082C9?style=flat-square&logo=nextcloud&logoColor=white" alt="Nextcloud">
-        <img src="https://img.shields.io/badge/status-beta-555?style=flat-square" alt="Status: beta">
+        <img src="https://img.shields.io/github/v/release/windowsxpchan/thyme?include_prereleases&style=flat-square&color=555" alt="Latest Thyme release">
       </p>
-      <p><a href="https://github.com/windowsxpchan/thyme#-install"><b>Install</b></a> · <a href="https://github.com/windowsxpchan/thyme#readme"><b>Read more</b></a></p>
+      <p><a href="https://github.com/windowsxpchan/thyme/releases"><b>Download</b></a> · <a href="https://github.com/windowsxpchan/thyme#readme"><b>Read more</b></a></p>
     </td>
   </tr>
 </table>
