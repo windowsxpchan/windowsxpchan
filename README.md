@@ -93,7 +93,7 @@ I'm **@windowsxpchan** here and **[@id0ts](https://x.com/id0ts)** on other netwo
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/windowsxpchan/PicketFence"><img src="https://raw.githubusercontent.com/windowsxpchan/PicketFence/main/assets/banner.png" alt="PicketFence banner" width="100%"></a>
       <h3>🪵 <a href="https://github.com/windowsxpchan/PicketFence">PicketFence</a></h3>
       <p>Tidy, see-through fences for your desktop icons. Sort them by hand, by rule or in one click, show live folders on the desktop, and roll fences up when you don't need them. Sorting never moves your files.</p>
@@ -103,6 +103,17 @@ I'm **@windowsxpchan** here and **[@id0ts](https://x.com/id0ts)** on other netwo
         <img src="https://img.shields.io/github/v/release/windowsxpchan/PicketFence?style=flat-square&color=555" alt="Latest PicketFence release">
       </p>
       <p><a href="https://github.com/windowsxpchan/PicketFence/releases/latest"><b>Download</b></a> · <a href="https://github.com/windowsxpchan/PicketFence#readme"><b>Read more</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/windowsxpchan/thyme"><img src="https://raw.githubusercontent.com/windowsxpchan/thyme/main/docs/banner.png" alt="Thyme banner" width="100%"></a>
+      <h3>🧾 <a href="https://github.com/windowsxpchan/thyme">Thyme</a></h3>
+      <p>Accounting that lives in your Nextcloud. Send invoices, match your bank statement, track stock and work out VAT, with full double-entry books on your own server.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+        <img src="https://img.shields.io/badge/Nextcloud-0082C9?style=flat-square&logo=nextcloud&logoColor=white" alt="Nextcloud">
+        <img src="https://img.shields.io/badge/status-beta-555?style=flat-square" alt="Status: beta">
+      </p>
+      <p><a href="https://github.com/windowsxpchan/thyme#-install"><b>Install</b></a> · <a href="https://github.com/windowsxpchan/thyme#readme"><b>Read more</b></a></p>
     </td>
   </tr>
 </table>
