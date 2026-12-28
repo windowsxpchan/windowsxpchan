@@ -68,6 +68,30 @@ I'm **@windowsxpchan** here and **[@id0ts](https://x.com/id0ts)** on other netwo
       <p><a href="https://github.com/windowsxpchan/signme/releases/latest"><b>Download</b></a> · <a href="https://github.com/windowsxpchan/signme#readme"><b>Read more</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/windowsxpchan/Connectr"><img src="https://raw.githubusercontent.com/windowsxpchan/Connectr/main/assets/banner.svg" alt="Connectr banner" width="100%"></a>
+      <h3>☁️ <a href="https://github.com/windowsxpchan/Connectr">Connectr</a></h3>
+      <p>Your Nextcloud as a drive letter in Windows 7. Sign in through your browser, 2FA included, and it reconnects when you sign in to Windows. One small file, nothing to install.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#">
+        <img src="https://img.shields.io/badge/Nextcloud-0082C9?style=flat-square&logo=nextcloud&logoColor=white" alt="Nextcloud">
+        <img src="https://img.shields.io/github/v/release/windowsxpchan/Connectr?style=flat-square&color=555" alt="Latest Connectr release">
+      </p>
+      <p><a href="https://github.com/windowsxpchan/Connectr/releases/latest"><b>Download</b></a> · <a href="https://github.com/windowsxpchan/Connectr#readme"><b>Read more</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/windowsxpchan/rowlight"><img src="https://raw.githubusercontent.com/windowsxpchan/rowlight/main/docs/rowlight-banner.svg" alt="Rowlight banner" width="100%"></a>
+      <h3>📱 <a href="https://github.com/windowsxpchan/rowlight">Rowlight</a></h3>
+      <p>For phone shops using Aronium POS. Put the IMEI or serial in the sale note and Rowlight highlights that device in your Excel stock list, in the seller's own colour.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#">
+        <img src="https://img.shields.io/badge/Aronium-POS-2f5bff?style=flat-square" alt="Aronium POS">
+        <img src="https://img.shields.io/github/v/release/windowsxpchan/rowlight?style=flat-square&color=555" alt="Latest Rowlight release">
+      </p>
+      <p><a href="https://github.com/windowsxpchan/rowlight/releases/latest"><b>Download</b></a> · <a href="https://github.com/windowsxpchan/rowlight#readme"><b>Read more</b></a></p>
+    </td>
+  </tr>
 </table>
 
 ## 🧰 More from the workbench
@@ -75,7 +99,6 @@ I'm **@windowsxpchan** here and **[@id0ts](https://x.com/id0ts)** on other netwo
 | Project | What it does | Built with |
 |---|---|---|
 | 🎵 **[Beatclone Install Tool](https://github.com/windowsxpchan/Beatclone-Install-Tool)** | Installs Beatclone on an Android device from a Windows PC: the APK, assets and user file, all over ADB | C# |
-| 📱 **[Aronium Notes Checker](https://github.com/windowsxpchan/aronium-notes-checker)** | Aronium POS plugin that highlights sold devices in an Excel stock list, using the IMEI or serial in the sale note | C# |
 | 🖼️ **[Aronium Logo Changer](https://github.com/windowsxpchan/aronium-logo-changer)** | Puts your own logo on the Aronium POS login screen without modifying any Aronium files | C#, PowerShell |
 | 💾 **[WorkTracer](https://github.com/windowsxpchan/WorkTracer)** | **Abandoned, replaced by [Bookr](https://github.com/windowsxpchan/Bookr).** Custom revisions of GrenSoft's old repair shop software | HTML, PHP |
 
