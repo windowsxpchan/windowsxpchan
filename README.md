@@ -92,6 +92,19 @@ I'm **@windowsxpchan** here and **[@id0ts](https://x.com/id0ts)** on other netwo
       <p><a href="https://github.com/windowsxpchan/rowlight/releases/latest"><b>Download</b></a> · <a href="https://github.com/windowsxpchan/rowlight#readme"><b>Read more</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/windowsxpchan/PicketFence"><img src="https://raw.githubusercontent.com/windowsxpchan/PicketFence/main/assets/banner.png" alt="PicketFence banner" width="100%"></a>
+      <h3>🪵 <a href="https://github.com/windowsxpchan/PicketFence">PicketFence</a></h3>
+      <p>Tidy, see-through fences for your desktop icons. Sort them by hand, by rule or in one click, show live folders on the desktop, and roll fences up when you don't need them. Your files never move.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" alt="C#">
+        <img src="https://img.shields.io/badge/Windows-7%20to%2011-D9822B?style=flat-square" alt="Windows 7 to 11">
+        <img src="https://img.shields.io/github/v/release/windowsxpchan/PicketFence?style=flat-square&color=555" alt="Latest PicketFence release">
+      </p>
+      <p><a href="https://github.com/windowsxpchan/PicketFence/releases/latest"><b>Download</b></a> · <a href="https://github.com/windowsxpchan/PicketFence#readme"><b>Read more</b></a></p>
+    </td>
+  </tr>
 </table>
 
 ## 🧰 More from the workbench
