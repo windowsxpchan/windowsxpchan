@@ -116,6 +116,19 @@ I'm **@windowsxpchan** here and **[@id0ts](https://x.com/id0ts)** on other netwo
       <p><a href="https://github.com/windowsxpchan/thyme/releases"><b>Download</b></a> · <a href="https://github.com/windowsxpchan/thyme#readme"><b>Read more</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/windowsxpchan/PressForge"><img src="https://raw.githubusercontent.com/windowsxpchan/PressForge/main/docs/images/banner.png" alt="PressForge banner" width="100%"></a>
+      <h3>📰 <a href="https://github.com/windowsxpchan/PressForge">PressForge</a></h3>
+      <p>Page layout that opens and saves Microsoft Publisher files. Make flyers, cards, calendars and posters from over 1,800 templates, with WordArt, free clipart, brand kits and a background remover that runs on your own PC.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+        <img src="https://img.shields.io/badge/Windows-64--bit-D9822B?style=flat-square" alt="64-bit Windows">
+        <img src="https://img.shields.io/github/v/release/windowsxpchan/PressForge?style=flat-square&color=555" alt="Latest PressForge release">
+      </p>
+      <p><a href="https://github.com/windowsxpchan/PressForge/releases/latest"><b>Download</b></a> · <a href="https://github.com/windowsxpchan/PressForge#readme"><b>Read more</b></a></p>
+    </td>
+  </tr>
 </table>
 
 ## 🧰 More from the workbench
