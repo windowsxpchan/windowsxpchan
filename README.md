@@ -120,7 +120,7 @@ I'm **@windowsxpchan** here and **[@id0ts](https://x.com/id0ts)** on other netwo
     <td colspan="2" valign="top">
       <a href="https://github.com/windowsxpchan/PressForge"><img src="https://raw.githubusercontent.com/windowsxpchan/PressForge/main/docs/images/banner.png" alt="PressForge banner" width="100%"></a>
       <h3>📰 <a href="https://github.com/windowsxpchan/PressForge">PressForge</a></h3>
-      <p>Page layout that opens and saves Microsoft Publisher files, and opens Illustrator files too. Make flyers, cards, calendars and posters from over 1,800 templates, with WordArt, free clipart and brand kits. It can also remove backgrounds and make pictures from your words, all on your own PC.</p>
+      <p>Page layout that opens and saves Microsoft Publisher files, and opens Illustrator files too. Make flyers, cards, calendars and social posts from over 1,900 templates, with 198 WordArt styles, Google Fonts, free clipart and brand kits. Work on a design together through your own Nextcloud, remove backgrounds, and make pictures from your words on your own PC.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
         <img src="https://img.shields.io/badge/Windows-64--bit-D9822B?style=flat-square" alt="64-bit Windows">
