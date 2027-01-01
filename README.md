@@ -120,13 +120,14 @@ I'm **@windowsxpchan** here and **[@id0ts](https://x.com/id0ts)** on other netwo
     <td colspan="2" valign="top">
       <a href="https://github.com/windowsxpchan/PressForge"><img src="https://raw.githubusercontent.com/windowsxpchan/PressForge/main/docs/images/banner.png" alt="PressForge banner" width="100%"></a>
       <h3>📰 <a href="https://github.com/windowsxpchan/PressForge">PressForge</a></h3>
-      <p>Page layout and slideshows on your own PC. Opens and saves Microsoft Publisher files, and opens PowerPoint, PDF and Illustrator files to edit too. Start from over 59,000 templates, including 1,000 for each of 57 professions and 172 slideshows you can present with notes, with 198 WordArt styles, Google Fonts and free clipart. Trace pictures into outlines, remove backgrounds, make pictures from your words, and work on a design together through your own Nextcloud.</p>
+      <p>Page layout and slideshows on your own computer. Opens and saves Microsoft Publisher files, and opens PowerPoint, PDF and Illustrator files to edit too. Start from over 59,000 templates, including 1,000 for each of 57 professions and 192 slideshows, and add QR codes, barcodes, charts, 198 WordArt styles and free photos and clipart. Remove backgrounds, make pictures from your words, print booklets and mail merges, export in CMYK, and work on a design together through your own Nextcloud.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
         <img src="https://img.shields.io/badge/Windows-64--bit-D9822B?style=flat-square" alt="64-bit Windows">
+        <img src="https://img.shields.io/badge/macOS-test%20version-555?style=flat-square&logo=apple&logoColor=white" alt="Test version for macOS">
         <img src="https://img.shields.io/github/v/release/windowsxpchan/PressForge?style=flat-square&color=555" alt="Latest PressForge release">
       </p>
-      <p><a href="https://windowsxpchan.github.io/PressForge/"><b>Website</b></a> · <a href="https://github.com/windowsxpchan/PressForge/releases/latest"><b>Download</b></a> · <a href="https://github.com/windowsxpchan/PressForge#readme"><b>Read more</b></a></p>
+      <p><a href="https://windowsxpchan.github.io/PressForge/try/"><b>Try it in your browser</b></a> · <a href="https://windowsxpchan.github.io/PressForge/"><b>Website</b></a> · <a href="https://github.com/windowsxpchan/PressForge/releases/latest"><b>Download</b></a> · <a href="https://github.com/windowsxpchan/PressForge/releases"><b>Mac test version</b></a> · <a href="https://github.com/windowsxpchan/PressForge#readme"><b>Read more</b></a></p>
     </td>
   </tr>
 </table>
